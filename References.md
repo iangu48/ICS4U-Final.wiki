@@ -1,9 +1,9 @@
 ## _Start Screen_
 The start screen allows you to either start a new game, or load a previously saved one.
 ### Register Screen
-> This screen allows you to create a username and password for potential future saving.
+> * This screen allows you to create a username and password for potential future saving.
 ### Login Screen
-> This screen allows you to login to your previously saved account, with your gameplay saved.
+> * This screen allows you to login to your previously saved account, with your gameplay saved.
 
 
 ## _The Room_
@@ -51,3 +51,9 @@ This will be your main game screen. It will allow you to do the majority of your
 `Manually save user progress to a save file`
 * Lights:
 `Purely aesthetic; darkens/brightens GUI`
+
+### The Village
+The Village consists of all your villagers/workers.
+
+These workers automatically gather resources for you in timely increments. You begin with a set amount of workers, of whom all begin as gatherers. You may increase the number of workers for each job, which are moved from gatherers to the specified job
+
