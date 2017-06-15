@@ -57,3 +57,15 @@ The Village consists of all your villagers/workers.
 
 These workers automatically gather resources for you in timely increments. You begin with a set amount of workers, of whom all begin as gatherers. You may increase the number of workers for each job, which are moved from gatherers to the specified job
 
+## _A Dusky Path (expedition):_
+This is where you begin your explorations, encountering events and fighting enemies. Before you enter the dusky path, you must prepare yourself.
+### The Prepare Screen:
+> This is where you select what items you want to bring with you, and prepare yourself with before leaving on your trip
+> At least ten cured meat are required to enter, other resources are unnecessary but it would help to bring weapons if owned.
+### Combat Screen:
+> This is where you will fight enemies. You have options to either attack the enemy, or heal yourself
+### Outpost Screen:
+> Find a cache of resources to take your pick from.
+### Loot Screen: 
+> After defeating an enemy a screen will show loot drops.
+> You have options to continue exploring, or return back to the room
