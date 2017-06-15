@@ -6,3 +6,4 @@ La Sala Morena is an interactive game, created by incorporating many techniques 
 * [References](https://github.com/iangu48/ICS4U-Final/wiki/References)
 * [Tutorial](https://github.com/iangu48/ICS4U-Final/wiki/Tutorial)
 * [Reflections](https://github.com/iangu48/ICS4U-Final/wiki/Reflections)
+* [System Testing](https://github.com/iangu48/ICS4U-Final/wiki/System-Testing)
