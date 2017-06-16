@@ -40,17 +40,17 @@ This will be your main game screen. It will allow you to do the majority of your
 * Convoy:
 `Consume resources to build a convoy; increases wood gain of gather wood`
 * Wooden arrow:
-`Consume resources to receive a wooden arrow; may be used in combat`
+`Consume resources to receive a wooden arrow; it increases damage of bow slightly`
 * Iron arrow:
-`Consume resources to receive an iron arrow; may be used in combat`
+`Consume resources to receive an iron arrow; it increases damage of bow moderately`
 * Steel arrow:
-`Consume resources to receive a steel arrow; may be used in combat`
+`Consume resources to receive a steel arrow; it increases damage of bow tremendously`
 * Expedition:
 `Brings you to A Dusky Path`
 * Save:
 `Manually save user progress to a save file`
-* Lights:
-`Purely aesthetic; darkens/brightens GUI`
+* Bow:
+`Consume resources to receive a bow; may be used in combat`
 
 ### The Village
 The Village consists of all your villagers/workers.
