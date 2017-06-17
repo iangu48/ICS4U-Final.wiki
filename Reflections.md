@@ -8,6 +8,7 @@ In this assignment, we decided to create a text-based RPG that utilized buttons 
 > Able to encrypt and decrypt save data for use
 > Able to AutoSave
 > Implemented Menu page, and user sign in
+> Allowed for debug file, where username is "debug" and password is "WWSSADADBABA", which gave a very large amount of resources
 ### Inventory:
 > Ability to add a new item to the inventory once received
 > Sorting of current inventory items by type and level, so that the high damage weapons are placed first, healing items second, and the rest of the generic items are sorted by item code
