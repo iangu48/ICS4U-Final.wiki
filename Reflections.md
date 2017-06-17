@@ -4,28 +4,28 @@ In this assignment, we decided to create a text-based RPG that utilized buttons 
 
 ## The functions that were achieved include:
 ### Game Mechanics:
-> Able to save game data into text file
-> Able to encrypt and decrypt save data for use
-> Able to AutoSave
-> Implemented Menu page, and user sign in
+> Able to save game data into text file.
+> Able to encrypt and decrypt save data for use.
+> Able to AutoSave.
+> Implemented Menu page, and user sign in.
 > Allowed for debug file, where username is "debug" and password is "WWSSADADBABA", which gave a very large amount of resources
 ### Inventory:
-> Ability to add a new item to the inventory once received
-> Sorting of current inventory items by type and level, so that the high damage weapons are placed first, healing items second, and the rest of the generic items are sorted by item code
-> The clearing of inventory on the player during the expedition once the player dies
+> Ability to add a new item to the inventory once received.
+> Sorting of current inventory items by type and level, so that the high damage weapons are placed first, healing items second, and the rest of the generic items are sorted by item code.
+> The clearing of inventory on the player during the expedition once the player dies.
 ### Map interaction on the Dusky Path:
-> Calculating drop rates from the environment and from enemies, utilizing the ItemDrop class in order to package the data needed to randomize loot
-> Randomizing enemy encounter rates using a simple random number generator
-> Periodically allowing the player to continue exploring or go back to base
+> Calculating drop rates from the environment and from enemies, utilizing the ItemDrop class in order to package the data needed to randomize loot.
+> Randomizing enemy encounter rates using a simple random number generator.
+> Periodically allowing the player to continue exploring or go back to base.
 ### Combat:
-> Manipulation of Player and Enemy health in the game, so that combat may be achieved
-> Implementation of turn-based combat system
+> Manipulation of Player and Enemy health in the game, so that combat may be achieved.
+> Implementation of turn-based combat system.
 ### Enemies:
-> Enemies are able to be added by adding them to the Enemy text file
+> Enemies are able to be added by adding them to the Enemy text file.
 ### Resource Management:
-> Automatic resource gathering
-> Able to allocate villager jobs
-> Able to build weapons and perform upgrades 
+> Automatic resource gathering.
+> Able to allocate villager jobs.
+> Able to build weapons and perform upgrades.
 ---
 Thus, the above list of functionalities of this program displays the effectiveness of the program and how it does indeed implement a majority of the goals that were outlined from the beginning.
 	
